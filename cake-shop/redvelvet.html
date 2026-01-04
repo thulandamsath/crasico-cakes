@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Red Velvet Cake - CRASICO CAKES</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #FFB3C6;
+      color: #3a3a3a;
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+    header {
+      background: #FFB3C6;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      border-bottom: 1px solid #e0c2cc;
+    }
+    header img.logo {
+      height: 50px;
+      width: 50px;
+      object-fit: contain;
+    }
+    .shop-name-container {
+      width: 100%;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .shop-name-container h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 2rem;
+      color: #4a2c2a;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    .shop-name-container hr {
+      margin-top: 0.5rem;
+      border: none;
+      height: 2px;
+      background-color: #4a2c2a;
+      width: 50px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 1px;
+    }
+    .page-content {
+      display: flex;
+      flex: 1;
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      gap: 2rem;
+      width: 100%;
+    }
+    aside.sidebar {
+      background-color: #FFE5EC;
+      width: 270px;
+      padding: 2rem 1.5rem;
+      box-sizing: border-box;
+      font-size: 1rem;
+      color: #555;
+      border-radius: 12px;
+      border: 1px solid #e0c2cc;
+      height: fit-content;
+    }
+    aside.sidebar h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      margin-top: 0;
+      color: #4a2c2a;
+    }
+    aside.sidebar p {
+      margin: 1rem 0;
+    }
+    main.content {
+      flex: 1;
+      background: white;
+      padding: 2.5rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+    main.content h2 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 700;
+      font-size: 2.4rem;
+      margin-top: 0;
+      margin-bottom: 1rem;
+      color: #4a2c2a;
+    }
+    main.content img {
+      width: 100%;
+      max-height: 300px;
+      object-fit: contain;
+      border-radius: 12px;
+      margin-bottom: 1.8rem;
+      background: #f7f7f7;
+    }
+    .description {
+      font-size: 1.15rem;
+      line-height: 1.6;
+      color: #555;
+      margin-bottom: 1rem;
+    }
+    .info {
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+      color: #4a2c2a;
+    }
+    .offer {
+      font-weight: 700;
+      color: #FF6F91;
+      margin: 1.5rem 0;
+      font-size: 1.1rem;
+    }
+    .payment-methods {
+      font-weight: 600;
+      margin: 1.5rem 0 0.5rem;
+      color: #4a2c2a;
+      font-size: 1.1rem;
+    }
+    .buttons {
+      margin-top: 2rem;
+      display: flex;
+      gap: 1rem;
+    }
+    button {
+      flex: 1;
+      padding: 0.8rem 0;
+      border: none;
+      border-radius: 8px;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      cursor: pointer;
+      transition: background-color 0.3s ease;
+      color: white;
+    }
+    button.add-to-cart {
+      background-color: #4a2c2a;
+    }
+    button.add-to-cart:disabled {
+      background-color: #aaa;
+      cursor: not-allowed;
+    }
+    button.buy-now {
+      background-color: #FF6F91;
+    }
+    button.buy-now:disabled {
+      background-color: #faa;
+      cursor: not-allowed;
+    }
+    a.back-link {
+      display: inline-block;
+      margin-top: 2.5rem;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      text-decoration: none;
+      color: #4a2c2a;
+      border-bottom: 2px solid transparent;
+      transition: border-color 0.3s ease;
+    }
+    a.back-link:hover {
+      border-color: #FF6F91;
+    }
+    footer.site-footer {
+      background-color: #FFB3C6;
+      color: #4a2c2a;
+      text-align: center;
+      padding: 1.5rem 0;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      margin-top: 3rem;
+      border-radius: 0 0 12px 12px;
+    }
+    .stock-status {
+      font-weight: 700;
+      margin-bottom: 1rem;
+    }
+    .stock-in {
+      color: green;
+    }
+    .stock-out {
+      color: red;
+    }
+    .wish-label {
+      font-weight: 600;
+      margin-top: 1.5rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 1.1rem;
+      color: #4a2c2a;
+      user-select: none;
+    }
+    @media (max-width: 900px) {
+      .page-content {
+        flex-direction: column;
+        margin: 1rem auto;
+        padding: 0 1rem;
+      }
+      aside.sidebar {
+        width: 100%;
+        border-radius: 12px;
+        border: 1px solid #e0c2cc;
+        margin-bottom: 1.5rem;
+        padding: 1.5rem;
+        text-align: center;
+      }
+      main.content {
+        padding: 2rem 1.5rem;
+        max-width: 100%;
+      }
+      .buttons {
+        flex-direction: column;
+      }
+      button {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="CRASICO CAKES Logo" class="logo" />
+    <div class="shop-name-container">
+      <h1>CRASICO CAKES</h1>
+      <hr />
+    </div>
+  </header>
+
+  <div class="page-content">
+    <aside class="sidebar">
+      <h2>Contact Us</h2>
+      <p>📞 074 0213789</p>
+      <p>📧 crasico.cakes@gmail.com</p>
+      <p>🏠 58/26 Colombo 2, Sri Lanka</p>
+    </aside>
+
+    <main class="content">
+      <h2>Red Velvet Cake</h2>
+
+      <p class="stock-status stock-out">Out of Stock</p>
+
+      <img src="images/redvelvet.jpg" alt="Red Velvet Cake" />
+
+      <p class="description">
+        Classic red velvet cake with cream cheese frosting — soft, moist, and perfect for any occasion.
+      </p>
+
+      <p class="info"><strong>Price:</strong> Rs. 2700</p>
+      <p class="info"><strong>Serves:</strong> 6-8 people</p>
+      <p class="info"><strong>Weight:</strong> 1.4 kg</p>
+
+      <p class="offer">Limited Time Offer! 15% off 🎉</p>
+
+      <p class="payment-methods"><strong>Payment Methods:</strong> Cash, Credit Card, Debit Card</p>
+
+      <label class="wish-label">
+        <input type="checkbox" disabled /> Add a wish on your cake (free)
+      </label>
+
+      <div class="buttons">
+        <button class="add-to-cart" disabled>Add to Cart</button>
+        <button class="buy-now" disabled>Buy Now</button>
+      </div>
+
+      <a href="index.html" class="back-link">&larr; Back to Cakes</a>
+
+      <footer class="site-footer">
+        &copy; 2026 CRASICO CAKES. All rights reserved.
+      </footer>
+    </main>
+  </div>
+</body>
+</html>

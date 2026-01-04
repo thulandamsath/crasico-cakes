@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CRASICO CAKES - Home</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&family=Open+Sans&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Open Sans', sans-serif;
+      background-color: #FFE5EC;
+      color: #3a3a3a;
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+    }
+    header {
+      background: #FFB3C6;
+      padding: 1rem 2rem;
+      display: flex;
+      align-items: center;
+      flex-direction: column;
+      border-bottom: 1px solid #e0c2cc;
+    }
+    header img.logo {
+      height: 50px;
+      width: 50px;
+      object-fit: contain;
+    }
+    .shop-name-container {
+      width: 100%;
+      text-align: center;
+      margin-top: 0.5rem;
+    }
+    .shop-name-container h1 {
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      font-size: 2rem;
+      color: #4a2c2a;
+      margin: 0;
+      letter-spacing: 2px;
+    }
+    .shop-name-container hr {
+      margin-top: 0.5rem;
+      border: none;
+      height: 2px;
+      background-color: #4a2c2a;
+      width: 50px;
+      margin-left: auto;
+      margin-right: auto;
+      border-radius: 1px;
+    }
+    main.container {
+      flex: 1;
+      max-width: 1100px;
+      margin: 2rem auto;
+      padding: 0 1rem;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    section.about {
+      background-color: #FFB3C6;
+      padding: 2rem 3rem;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      color: #4a2c2a;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      margin-bottom: 3rem;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+    }
+    section.about h2 {
+      margin-top: 0;
+      font-size: 2rem;
+      margin-bottom: 1rem;
+    }
+    section.cakes-list {
+      display: flex;
+      gap: 2rem;
+      overflow-x: auto;
+      padding-bottom: 1rem;
+      scroll-behavior: smooth;
+    }
+    .cake-item {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+      flex: 0 0 220px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+      padding: 1rem 1rem 1.5rem;
+      cursor: pointer;
+      transition: transform 0.3s ease;
+      text-decoration: none;
+      color: #3a3a3a;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+    }
+    .cake-item:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    }
+    .cake-item img {
+      width: 180px;
+      height: 140px;
+      object-fit: contain;
+      border-radius: 10px;
+      margin-bottom: 0.8rem;
+      background: #f7f7f7;
+    }
+    .cake-item .cake-name {
+      font-size: 1.2rem;
+      color: #4a2c2a;
+      user-select: none;
+    }
+    aside.sidebar {
+      background-color: #FFE5EC;
+      max-width: 280px;
+      margin: 3rem auto 2rem;
+      padding: 1.5rem 2rem;
+      border-radius: 12px;
+      border: 1px solid #e0c2cc;
+      color: #555;
+      font-size: 1rem;
+      font-weight: 600;
+      font-family: 'Montserrat', sans-serif;
+      text-align: center;
+    }
+    aside.sidebar h2 {
+      color: #4a2c2a;
+      margin-top: 0;
+      margin-bottom: 1rem;
+    }
+    aside.sidebar p {
+      margin: 0.4rem 0;
+    }
+    footer.site-footer {
+      background-color: #FFB3C6;
+      color: #4a2c2a;
+      text-align: center;
+      padding: 1.5rem 0;
+      font-family: 'Montserrat', sans-serif;
+      font-weight: 600;
+      margin-top: auto;
+      border-radius: 0 0 12px 12px;
+    }
+    /* Scrollbar for horizontal cakes list */
+    section.cakes-list::-webkit-scrollbar {
+      height: 8px;
+    }
+    section.cakes-list::-webkit-scrollbar-thumb {
+      background-color: #FF6F91;
+      border-radius: 4px;
+    }
+    section.cakes-list::-webkit-scrollbar-track {
+      background: #FFE5EC;
+    }
+    @media (max-width: 700px) {
+      section.cakes-list {
+        gap: 1rem;
+      }
+      .cake-item {
+        flex: 0 0 160px;
+      }
+      .cake-item img {
+        width: 140px;
+        height: 110px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="images/logo.png" alt="CRASICO CAKES Logo" class="logo" />
+    <div class="shop-name-container">
+      <h1>CRASICO CAKES</h1>
+      <hr />
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="about">
+      <h2>Welcome to CRASICO CAKES</h2>
+      <p>
+        At CRASICO CAKES, we bake with passion and perfection. Our cakes are crafted with the finest ingredients, designed to make every occasion sweeter and memorable.
+        Visit us or contact us to order your favorite cake today!
+      </p>
+    </section>
+
+    <section class="cakes-list" aria-label="List of cakes">
+      <a href="chocolate.html" class="cake-item">
+        <img src="images/chocolate.jpg" alt="Chocolate Cake" />
+        <div class="cake-name">Chocolate Cake</div>
+      </a>
+      <a href="redvelvet.html" class="cake-item">
+        <img src="images/redvelvet.jpg" alt="Red Velvet Cake" />
+        <div class="cake-name">Red Velvet Cake</div>
+      </a>
+      <a href="blueberry.html" class="cake-item">
+        <img src="images/blueberry.jpg" alt="Blueberry Cake" />
+        <div class="cake-name">Blueberry Cake</div>
+      </a>
+      <a href="jar.html" class="cake-item">
+        <img src="images/jar.jpg" alt="Jar Cake" />
+        <div class="cake-name">Jar Cake</div>
+      </a>
+      <a href="vanilla.html" class="cake-item">
+        <img src="images/vanilla.jpg" alt="Vanilla Cake" />
+        <div class="cake-name">Vanilla Cake</div>
+      </a>
+      <a href="chocolatespecial.html" class="cake-item">
+        <img src="images/chocolatespecial.jpg" alt="Chocolate Special Cake" />
+        <div class="cake-name">Chocolate Special Cake</div>
+      </a>
+    </section>
+
+    <aside class="sidebar" aria-label="Contact information">
+      <h2>Contact Us</h2>
+      <p>📞 074 0213789</p>
+      <p>📧 crasico.cakes@gmail.com</p>
+      <p>🏠 58/26 Colombo 2, Sri Lanka</p>
+    </aside>
+  </main>
+
+  <footer class="site-footer">
+    &copy; 2026 CRASICO CAKES. All rights reserved.
+  </footer>
+</body>
+</html>
